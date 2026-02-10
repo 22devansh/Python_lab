@@ -1,0 +1,6 @@
+print("HELLO I WILL INTRODUCE MYSELF")
+print("Name: Devansh Rana")
+print("Age: 20")
+print("Job: Software Developer")
+print("Address: Uttar Pradesh")
+print("DOB: 22/09/2005")
